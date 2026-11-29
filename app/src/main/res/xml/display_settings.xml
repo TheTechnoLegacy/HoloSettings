@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Structure follows AOSP 4.4 res/xml/display_settings.xml -->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+        android:title="Display">
+
+    <com.techno.settings.BrightnessPreference
+            android:key="brightness"
+            android:title="Brightness"
+            android:dialogTitle="Brightness"
+            android:persistent="false" />
+
+    <Preference
+            android:key="wallpaper"
+            android:title="Wallpaper" />
+
+    <CheckBoxPreference
+            android:key="accelerometer"
+            android:title="Auto-rotate screen"
+            android:persistent="false" />
+
+    <ListPreference
+            android:key="screen_timeout"
+            android:title="Sleep"
+            android:dialogTitle="Sleep"
+            android:persistent="false"
+            android:entries="@array/sleep_names"
+            android:entryValues="@array/sleep_values" />
+
+    <Preference
+            android:key="screensaver"
+            android:title="Daydream" />
+
+    <ListPreference
+            android:key="font_size"
+            android:title="Font size"
+            android:dialogTitle="Font size"
+            android:persistent="false"
+            android:entries="@array/font_names"
+            android:entryValues="@array/font_values" />
+
+    <Preference
+            android:key="wifi_display"
+            android:title="Cast screen" />
+</PreferenceScreen>

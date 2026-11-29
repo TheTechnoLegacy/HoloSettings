@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:key="act:android.settings.AIRPLANE_MODE_SETTINGS" android:title="Airplane mode" />
+    <Preference android:key="act:android.settings.NFC_SETTINGS" android:title="NFC" />
+    <Preference android:key="act:android.net.vpn.SETTINGS" android:title="VPN" />
+    <Preference android:key="act:android.settings.NETWORK_OPERATOR_SETTINGS" android:title="Mobile networks" />
+    <Preference android:key="act:android.settings.WIRELESS_SETTINGS" android:title="Tethering &amp; other" />
+</PreferenceScreen>

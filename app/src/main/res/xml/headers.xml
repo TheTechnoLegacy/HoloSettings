@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Structure follows AOSP 4.4 res/xml/settings_headers.xml -->
+<preference-headers xmlns:android="http://schemas.android.com/apk/res/android">
+    <header android:id="@+id/wireless_section" android:title="Wireless &amp; networks" />
+    <header android:id="@+id/wifi_settings" android:fragment="com.techno.settings.WifiFragment" android:icon="@drawable/ic_settings_wireless" android:title="Wi-Fi" />
+    <header android:id="@+id/bluetooth_settings" android:fragment="com.techno.settings.BluetoothFragment" android:icon="@drawable/ic_settings_bluetooth2" android:title="Bluetooth" />
+    <header android:id="@+id/data_usage_settings" android:fragment="com.techno.settings.PrefsFragment" android:icon="@drawable/ic_settings_data_usage" android:title="Data usage">
+        <extra android:name="class" android:value="com.techno.settings.DataUsageActivity" />
+    </header>
+    <header android:id="@+id/wireless_settings" android:fragment="com.techno.settings.PrefsFragment" android:icon="@drawable/empty_icon" android:title="More…">
+        <extra android:name="xml" android:value="more" />
+    </header>
+    <header android:id="@+id/device_section" android:title="Device" />
+    <header android:id="@+id/home_settings" android:fragment="com.techno.settings.PrefsFragment" android:icon="@drawable/ic_settings_home" android:title="Home">
+        <extra android:name="act" android:value="android.settings.HOME_SETTINGS" />
+    </header>
+    <header android:id="@+id/sound_settings" android:fragment="com.techno.settings.SoundFragment" android:icon="@drawable/ic_settings_sound" android:title="Sound" />
+    <header android:id="@+id/display_settings" android:fragment="com.techno.settings.DisplayFragment" android:icon="@drawable/ic_settings_display" android:title="Display" />
+    <header android:id="@+id/storage_settings" android:fragment="com.techno.settings.StorageFragment" android:icon="@drawable/ic_settings_storage" android:title="Storage" />
+    <header android:id="@+id/battery_settings" android:fragment="com.techno.settings.BatteryFragment" android:icon="@drawable/ic_settings_battery" android:title="Battery" />
+    <header android:id="@+id/application_settings" android:fragment="com.techno.settings.PrefsFragment" android:icon="@drawable/ic_settings_applications" android:title="Apps">
+        <extra android:name="class" android:value="com.techno.settings.AppsActivity" />
+    </header>
+    <header android:id="@+id/personal_section" android:title="Personal" />
+    <header android:id="@+id/location_settings" android:fragment="com.techno.settings.PrefsFragment" android:icon="@drawable/ic_settings_location" android:title="Location access">
+        <extra android:name="act" android:value="android.settings.LOCATION_SOURCE_SETTINGS" />
+    </header>
+    <header android:id="@+id/security_settings" android:fragment="com.techno.settings.SecurityFragment" android:icon="@drawable/ic_settings_security" android:title="Security" />
+    <header android:id="@+id/language_settings" android:fragment="com.techno.settings.LanguageFragment" android:icon="@drawable/ic_settings_language" android:title="Language &amp; input" />
+    <header android:id="@+id/privacy_settings" android:fragment="com.techno.settings.PrefsFragment" android:icon="@drawable/ic_settings_backup" android:title="Backup &amp; reset">
+        <extra android:name="act" android:value="android.settings.PRIVACY_SETTINGS" />
+    </header>
+    <header android:id="@+id/account_settings" android:title="Accounts" />
+    <header android:id="@+id/account_add" android:fragment="com.techno.settings.PrefsFragment" android:icon="@drawable/ic_menu_add_dark" android:title="Add account">
+        <extra android:name="act" android:value="android.settings.ADD_ACCOUNT_SETTINGS" />
+    </header>
+    <header android:id="@+id/system_section" android:title="System" />
+    <header android:id="@+id/date_time_settings" android:fragment="com.techno.settings.DateTimeFragment" android:icon="@drawable/ic_settings_date_time" android:title="Date &amp; time" />
+    <header android:id="@+id/accessibility_settings" android:fragment="com.techno.settings.AccessibilityFragment" android:icon="@drawable/ic_settings_accessibility" android:title="Accessibility" />
+    <header android:id="@+id/print_settings" android:fragment="com.techno.settings.PrefsFragment" android:icon="@drawable/ic_settings_about" android:title="Printing">
+        <extra android:name="act" android:value="android.settings.ACTION_PRINT_SETTINGS" />
+    </header>
+    <header android:id="@+id/development_settings" android:fragment="com.techno.settings.DeveloperFragment" android:icon="@drawable/ic_settings_development" android:title="Developer options" />
+    <header android:id="@+id/about_settings" android:fragment="com.techno.settings.AboutFragment" android:icon="@drawable/ic_settings_about" android:title="About phone" />
+</preference-headers>

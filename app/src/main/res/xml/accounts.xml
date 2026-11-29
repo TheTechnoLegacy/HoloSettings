@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:key="act:android.settings.SYNC_SETTINGS" android:title="Accounts &amp; sync" />
+    <Preference android:key="act:android.settings.ADD_ACCOUNT_SETTINGS" android:title="Add account" />
+</PreferenceScreen>

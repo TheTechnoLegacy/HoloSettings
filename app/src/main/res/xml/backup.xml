@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:key="act:android.settings.PRIVACY_SETTINGS" android:title="Backup &amp; reset" />
+</PreferenceScreen>

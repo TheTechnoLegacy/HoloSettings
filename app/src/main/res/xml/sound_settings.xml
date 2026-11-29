@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Structure follows AOSP 4.4 res/xml/sound_settings.xml (dock and emergency tone omitted) -->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+        android:title="Sound"
+        android:key="sound_settings">
+
+    <com.techno.settings.VolumesPreference
+            android:key="ring_volume"
+            android:title="Volumes"
+            android:dialogTitle="Volumes"
+            android:persistent="false" />
+
+    <Preference
+            android:key="musicfx"
+            android:title="Music effects" />
+
+    <PreferenceCategory
+            android:key="category_calls_and_notification"
+            android:title="Call ringtone &amp; vibrate" />
+
+    <com.techno.settings.SystemRingtonePreference
+            android:key="ringtone"
+            android:title="Phone ringtone"
+            android:dialogTitle="Phone ringtone"
+            android:persistent="false"
+            android:ringtoneType="ringtone" />
+
+    <CheckBoxPreference
+            android:key="vibrate_when_ringing"
+            android:title="Vibrate when ringing"
+            android:persistent="false" />
+
+    <PreferenceCategory android:title="System" />
+
+    <com.techno.settings.SystemRingtonePreference
+            android:key="notification_sound"
+            android:title="Default notification sound"
+            android:dialogTitle="Default notification sound"
+            android:persistent="false"
+            android:ringtoneType="notification" />
+
+    <CheckBoxPreference android:key="dtmf_tone" android:title="Dial pad touch tones" android:persistent="false" />
+    <CheckBoxPreference android:key="sound_effects" android:title="Touch sounds" android:persistent="false" />
+    <CheckBoxPreference android:key="lock_sounds" android:title="Screen lock sound" android:persistent="false" />
+    <CheckBoxPreference android:key="haptic_feedback" android:title="Vibrate on touch" android:persistent="false" />
+</PreferenceScreen>
