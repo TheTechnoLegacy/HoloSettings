@@ -1,4 +1,0 @@
-HoloSettings reuses layouts, strings, icons and code from the Android Open Source Project
-(packages/apps/Settings, android-4.4.4_r1 and android-4.3_r2.1), licensed under the Apache License, Version 2.0:
-http://www.apache.org/licenses/LICENSE-2.0
-Ported parts: main menu header adapter, Wi-Fi screen, About phone, Status, power control widget, icons and resources.
