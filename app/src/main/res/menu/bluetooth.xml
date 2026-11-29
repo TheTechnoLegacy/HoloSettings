@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/bt_switch" android:title="Bluetooth"
+        android:actionLayout="@layout/action_switch" android:showAsAction="always" />
+    <item android:id="@+id/bt_scan" android:title="Scan for devices" android:showAsAction="never" />
+    <item android:id="@+id/bt_rename" android:title="Rename phone" android:showAsAction="never" />
+    <item android:id="@+id/bt_system" android:title="System Bluetooth settings" android:showAsAction="never" />
+</menu>
