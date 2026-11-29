@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sleep_names">
+        <item>15 seconds</item><item>30 seconds</item><item>1 minute</item>
+        <item>2 minutes</item><item>5 minutes</item><item>10 minutes</item><item>30 minutes</item>
+    </string-array>
+    <string-array name="sleep_values">
+        <item>15000</item><item>30000</item><item>60000</item>
+        <item>120000</item><item>300000</item><item>600000</item><item>1800000</item>
+    </string-array>
+    <string-array name="font_names">
+        <item>Small</item><item>Normal</item><item>Large</item><item>Huge</item>
+    </string-array>
+    <string-array name="font_values">
+        <item>0.85</item><item>1.0</item><item>1.15</item><item>1.3</item>
+    </string-array>
+</resources>

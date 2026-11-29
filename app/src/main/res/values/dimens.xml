@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="header_icon_width">28dp</dimen>
+    <dimen name="device_memory_usage_button_width">14dp</dimen>
+    <dimen name="device_memory_usage_button_height">14dp</dimen>
+    <dimen name="appwidget_min_width">280dip</dimen>
+    <dimen name="appwidget_min_height">40dip</dimen>
+    <dimen name="action_bar_switch_padding">16dip</dimen>
+</resources>

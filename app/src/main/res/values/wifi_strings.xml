@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copied from AOSP 4.4.4 packages/apps/Settings (Apache License 2.0) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="please_select_phase2">Phase 2 authentication</string>
+    <string name="proxy_exclusionlist_hint">example.com,mycomp.test.com,localhost</string>
+    <string name="proxy_exclusionlist_label">Bypass proxy for</string>
+    <string name="proxy_hostname_hint">proxy.example.com</string>
+    <string name="proxy_hostname_label">Proxy hostname</string>
+    <string name="proxy_port_hint" translatable="false">8080</string>
+    <string name="proxy_port_label">Proxy port</string>
+    <string name="proxy_settings_title">Proxy</string>
+    <string name="proxy_warning_limited_support">The HTTP proxy is used by the browser but may not be used by the other apps.</string>
+    <string name="status_unavailable">Unavailable</string>
+    <string name="wifi_add_network">Add network</string>
+    <string name="wifi_advanced_ip_address_title">IP address</string>
+    <string name="wifi_advanced_mac_address_title">MAC address</string>
+    <string name="wifi_advanced_titlebar">Advanced Wi\u2011Fi</string>
+    <string name="wifi_cancel">Cancel</string>
+    <string name="wifi_connect">Connect</string>
+    <string name="wifi_disabled_generic">Disabled</string>
+    <string name="wifi_dns1">DNS 1</string>
+    <string name="wifi_dns1_hint" translatable="false">8.8.8.8</string>
+    <string name="wifi_dns2">DNS 2</string>
+    <string name="wifi_dns2_hint" translatable="false">8.8.4.4</string>
+    <string name="wifi_eap_anonymous">Anonymous identity</string>
+    <string name="wifi_eap_ca_cert">CA certificate</string>
+    <string name="wifi_eap_identity">Identity</string>
+    <string name="wifi_eap_method">EAP method</string>
+    <string name="wifi_eap_user_cert">User certificate</string>
+    <string name="wifi_empty_list_wifi_off">To see available networks, turn Wi\u2011Fi on.</string>
+    <string name="wifi_empty_list_wifi_on">Searching for Wi\u2011Fi networks\u2026</string>
+    <string name="wifi_error">Error</string>
+    <string name="wifi_fail_to_scan">Can\'t scan for networks</string>
+    <string name="wifi_failed_connect_message">Failed to connect to network</string>
+    <string name="wifi_failed_forget_message">Failed to forget network</string>
+    <string name="wifi_failed_save_message">Failed to save network</string>
+    <string name="wifi_forget">Forget</string>
+    <string name="wifi_gateway">Gateway</string>
+    <string name="wifi_gateway_hint" translatable="false">192.168.1.1</string>
+    <string name="wifi_install_credentials">Install certificates</string>
+    <string name="wifi_ip_address">IP address</string>
+    <string name="wifi_ip_address_hint" translatable="false">192.168.1.128</string>
+    <string name="wifi_ip_settings">IP settings</string>
+    <string name="wifi_menu_advanced">Advanced</string>
+    <string name="wifi_menu_connect">Connect to network</string>
+    <string name="wifi_menu_forget">Forget network</string>
+    <string name="wifi_menu_modify">Modify network</string>
+    <string name="wifi_menu_scan">Scan</string>
+    <string name="wifi_network_prefix_length">Network prefix length</string>
+    <string name="wifi_network_prefix_length_hint" translatable="false">24</string>
+    <string name="wifi_not_in_range">Not in range</string>
+    <string name="wifi_notify_open_networks">Network notification</string>
+    <string name="wifi_notify_open_networks_summary">Notify me when an open network is available</string>
+    <string name="wifi_password">Password</string>
+    <string name="wifi_poor_network_detection">Avoid poor connections</string>
+    <string name="wifi_poor_network_detection_summary">Don\'t use a Wi\u2011Fi network unless it has a good Internet connection</string>
+    <string name="wifi_remembered">Saved</string>
+    <string name="wifi_save">Save</string>
+    <string name="wifi_scan_always_available">Scanning always available</string>
+    <string name="wifi_scan_always_available_summary">Let Google\'s location service and other apps scan for networks, even when Wi-Fi is off</string>
+    <string name="wifi_scan_notify_text_location_off">Apps may scan for nearby networks, even when Wi-Fi is off. If you don\'t want this to happen, go to Advanced &gt; Scanning always available.</string>
+    <string name="wifi_scan_notify_text_location_on">To improve location accuracy and for other purposes, Google and other apps may scan for nearby networks, even when Wi-Fi is off. If you don\'t want this to happen, go to Advanced &gt; Scanning always available.</string>
+    <string name="wifi_secured_first_item">Secured with <xliff:g id="wifi_security_short">%1$s</xliff:g></string>
+    <string name="wifi_secured_second_item">, secured with <xliff:g id="wifi_security_short">%1$s</xliff:g></string>
+    <string name="wifi_security">Security</string>
+    <string name="wifi_security_eap">802.1x EAP</string>
+    <string name="wifi_security_none">None</string>
+    <string name="wifi_security_psk_generic">@string/wifi_security_wpa_wpa2</string>
+    <string name="wifi_security_short_eap">802.1x</string>
+    <string name="wifi_security_short_psk_generic">@string/wifi_security_short_wpa_wpa2</string>
+    <string name="wifi_security_short_wep">WEP</string>
+    <string name="wifi_security_short_wpa">WPA</string>
+    <string name="wifi_security_short_wpa2">WPA2</string>
+    <string name="wifi_security_short_wpa_wpa2">WPA/WPA2</string>
+    <string name="wifi_security_wep">WEP</string>
+    <string name="wifi_security_wpa">WPA PSK</string>
+    <string name="wifi_security_wpa2">WPA2 PSK</string>
+    <string name="wifi_security_wpa_wpa2">WPA/WPA2 PSK</string>
+    <string name="wifi_setting_frequency_band_summary">Specify the frequency range of operation</string>
+    <string name="wifi_setting_frequency_band_title">Wi\u2011Fi frequency band</string>
+    <string name="wifi_setting_sleep_policy_error">There was a problem changing the setting</string>
+    <string name="wifi_setting_sleep_policy_title">Keep Wi\u2011Fi on during sleep</string>
+    <string name="wifi_settings_category">Wi\u2011Fi settings</string>
+    <string name="wifi_show_advanced">Show advanced options</string>
+    <string name="wifi_show_password">Show password</string>
+    <string name="wifi_signal">Signal strength</string>
+    <string name="wifi_speed">Link speed</string>
+    <string name="wifi_ssid">Network SSID</string>
+    <string name="wifi_ssid_hint">Enter the SSID</string>
+    <string name="wifi_starting">Turning Wi\u2011Fi on\u2026</string>
+    <string name="wifi_status">Status</string>
+    <string name="wifi_stopping">Turning off Wi\u2011Fi\u2026</string>
+    <string name="wifi_suspend_optimizations">Wi\u2011Fi optimization</string>
+    <string name="wifi_suspend_optimizations_summary">Minimize battery usage when Wi\u2011Fi is on</string>
+    <string name="wifi_unchanged">(unchanged)</string>
+    <string name="wifi_unspecified">(unspecified)</string>
+    <string name="wifi_wps_available_first_item">WPS available</string>
+    <string name="wifi_wps_available_second_item">\u0020(WPS available)</string>
+</resources>

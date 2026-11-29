@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 4.3 look (default): plain Theme.Holo, the translucent Holo action bar. -->
+    <style name="Theme.Settings43" parent="@android:style/Theme.Holo">
+        <item name="wifi_signal">@drawable/wifi_signal_dark</item>
+    </style>
+
+    <!-- Android 4.4 look: AOSP 4.4 Theme.Settings uses the solid Holo action bar (Widget.Holo.ActionBar.Solid). -->
+    <style name="ActionBarSettings44" parent="@android:style/Widget.Holo.ActionBar.Solid" />
+    <style name="Theme.Settings44" parent="@android:style/Theme.Holo">
+        <item name="android:actionBarStyle">@style/ActionBarSettings44</item>
+        <item name="wifi_signal">@drawable/wifi_signal_dark</item>
+    </style>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="PercentageBarChart">
+        <attr name="minTickWidth" format="dimension" />
+        <attr name="emptyColor" format="color" />
+    </declare-styleable>
+    <attr name="wifi_signal" format="reference" />
+    <attr name="state_encrypted" format="boolean" />
+</resources>

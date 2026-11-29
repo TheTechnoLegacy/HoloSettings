@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copied from AOSP 4.4.4 packages/apps/Settings (Apache License 2.0) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="about_settings">About phone</string>
+    <string name="additional_system_update_settings_list_item_title">Additional system updates</string>
+    <string name="baseband_version">Baseband version</string>
+    <string name="battery_info_status_charging">Charging</string>
+    <string name="battery_info_status_charging_ac">(AC)</string>
+    <string name="battery_info_status_charging_usb">(USB)</string>
+    <string name="battery_info_status_charging_wireless">(wireless)</string>
+    <string name="battery_info_status_discharging">Not charging</string>
+    <string name="battery_info_status_full">Full</string>
+    <string name="battery_info_status_not_charging">Not charging</string>
+    <string name="battery_info_status_unknown">Unknown</string>
+    <string name="battery_level_title">Battery level</string>
+    <string name="battery_status_title">Battery status</string>
+    <string name="build_number">Build number</string>
+    <string name="cancel">Cancel</string>
+    <string name="contributors_title">Contributors</string>
+    <string name="copyright_title">Copyright</string>
+    <string name="device_info_default">Unknown</string>
+    <string name="device_info_not_available">Not available</string>
+    <string name="device_status">Status</string>
+    <string name="device_status_activity_title">Status</string>
+    <string name="device_status_summary">Phone number, signal, etc.</string>
+    <string name="fcc_equipment_id">Equipment ID</string>
+    <string name="firmware_version">Android version</string>
+    <string name="kernel_version">Kernel version</string>
+    <string name="legal_information">Legal information</string>
+    <string name="license_title">License</string>
+    <string name="model_number">Model number</string>
+    <string name="radioInfo_data_connected">Connected</string>
+    <string name="radioInfo_data_connecting">Connecting</string>
+    <string name="radioInfo_data_disconnected">Disconnected</string>
+    <string name="radioInfo_data_suspended">Suspended</string>
+    <string name="radioInfo_display_asu">asu</string>
+    <string name="radioInfo_display_dbm">dBm</string>
+    <string name="radioInfo_roaming_in">Roaming</string>
+    <string name="radioInfo_roaming_not">Not roaming</string>
+    <string name="radioInfo_service_in">In service</string>
+    <string name="radioInfo_service_off">Radio off</string>
+    <string name="radioInfo_service_out">Out of service</string>
+    <string name="radioInfo_unknown">unknown</string>
+    <string name="regulatory_information">Regulatory information</string>
+    <string name="selinux_status">SELinux status</string>
+    <string name="selinux_status_disabled">Disabled</string>
+    <string name="selinux_status_enforcing">Enforcing</string>
+    <string name="selinux_status_permissive">Permissive</string>
+    <string name="settings_safetylegal_title">Safety information</string>
+    <string name="show_dev_already">No need, you are already a developer.</string>
+    <string name="show_dev_on">You are now a developer!</string>
+    <string name="status_bt_address">Bluetooth address</string>
+    <string name="status_data_state">Mobile network state</string>
+    <string name="status_icc_id">ICCID</string>
+    <string name="status_imei">IMEI</string>
+    <string name="status_imei_sv">IMEI SV</string>
+    <string name="status_latest_area_info">Operator info</string>
+    <string name="status_meid_number">MEID</string>
+    <string name="status_min_number">MIN</string>
+    <string name="status_network_type">Mobile network type</string>
+    <string name="status_number">My phone number</string>
+    <string name="status_operator">Network</string>
+    <string name="status_prl_version">PRL version</string>
+    <string name="status_roaming">Roaming</string>
+    <string name="status_serial_number">Serial number</string>
+    <string name="status_service_state">Service state</string>
+    <string name="status_signal_strength">Signal strength</string>
+    <string name="status_up_time">Up time</string>
+    <string name="status_wifi_mac_address">Wi\u2011Fi MAC address</string>
+    <string name="status_wimax_mac_address">4G MAC address</string>
+    <string name="system_update_settings_list_item_summary">""</string>
+    <string name="system_update_settings_list_item_title">System updates</string>
+    <string name="terms_title">Terms and conditions</string>
+    <plurals name="show_dev_countdown">
+        <item quantity="one">You are now <xliff:g id="step_count">%1$d</xliff:g> step away from being a developer.</item>
+        <item quantity="other">You are now <xliff:g id="step_count">%1$d</xliff:g> steps away from being a developer.</item>
+    </plurals>
+    <!-- AOSP config.xml: empty, so the "additional system update" row is not used -->
+    <string name="additional_system_update" translatable="false"></string>
+    <string name="additional_system_update_menu" translatable="false"></string>
+</resources>
