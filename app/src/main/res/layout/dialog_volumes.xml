@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layout follows AOSP preference_dialog_ringervolume.xml: one description + mute button + slider per stream -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:gravity="center_horizontal"
+        android:paddingBottom="12dip" android:paddingTop="12dip">
+        <TextView android:textAppearance="?android:attr/textAppearanceSmall"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="0dip" android:paddingStart="16dip" android:layout_gravity="start"
+            android:text="Music, video, games, &amp; other media" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="8dip">
+            <ImageView android:id="@+id/media_mute_button" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:padding="16dip"
+                android:background="?android:attr/selectableItemBackground" android:contentDescription="@null" />
+            <SeekBar android:id="@+id/media_volume_seekbar" android:layout_width="0dip"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:paddingTop="2dip" android:layout_marginEnd="16dip" />
+        </LinearLayout>
+        <TextView android:textAppearance="?android:attr/textAppearanceSmall"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dip" android:paddingStart="16dip" android:layout_gravity="start"
+            android:text="Ringtone" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="8dip">
+            <ImageView android:id="@+id/ringer_mute_button" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:padding="16dip"
+                android:background="?android:attr/selectableItemBackground" android:contentDescription="@null" />
+            <SeekBar android:id="@+id/ringer_volume_seekbar" android:layout_width="0dip"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:paddingTop="2dip" android:layout_marginEnd="16dip" />
+        </LinearLayout>
+        <TextView android:textAppearance="?android:attr/textAppearanceSmall"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dip" android:paddingStart="16dip" android:layout_gravity="start"
+            android:text="Notifications" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="8dip">
+            <ImageView android:id="@+id/notification_mute_button" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:padding="16dip"
+                android:background="?android:attr/selectableItemBackground" android:contentDescription="@null" />
+            <SeekBar android:id="@+id/notification_volume_seekbar" android:layout_width="0dip"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:paddingTop="2dip" android:layout_marginEnd="16dip" />
+        </LinearLayout>
+        <TextView android:textAppearance="?android:attr/textAppearanceSmall"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dip" android:paddingStart="16dip" android:layout_gravity="start"
+            android:text="Alarms" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="8dip">
+            <ImageView android:id="@+id/alarm_mute_button" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:padding="16dip"
+                android:background="?android:attr/selectableItemBackground" android:contentDescription="@null" />
+            <SeekBar android:id="@+id/alarm_volume_seekbar" android:layout_width="0dip"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:paddingTop="2dip" android:layout_marginEnd="16dip" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

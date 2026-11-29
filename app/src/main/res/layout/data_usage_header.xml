@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Header of the Data usage list, after AOSP 4.4 data_usage_summary: cycle picker, total, chart, then the Apps list -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:id="@+id/cycle_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="?android:attr/listChoiceBackgroundIndicator" android:clickable="true"
+        android:drawableRight="@android:drawable/arrow_down_float" android:gravity="center_vertical"
+        android:minHeight="48dp" android:paddingLeft="16dp" android:paddingRight="16dp"
+        android:textAppearance="?android:attr/textAppearanceMedium" />
+    <TextView android:id="@+id/total_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingLeft="16dp" android:paddingRight="16dp" android:textSize="28sp" />
+    <TextView android:id="@+id/total_label" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingLeft="16dp" android:paddingRight="16dp" android:textAppearance="?android:attr/textAppearanceSmall" />
+    <com.techno.settings.DataChartView android:id="@+id/chart" android:layout_width="match_parent"
+        android:layout_height="140dp" android:layout_margin="16dp" />
+    <Button android:id="@+id/btn_usage_access" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp" android:layout_marginRight="16dp" android:text="Allow usage access to see data usage"
+        android:visibility="gone" />
+    <TextView android:id="@+id/apps_title" style="?android:attr/listSeparatorTextViewStyle"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingLeft="16dp" android:text="Apps" />
+</LinearLayout>

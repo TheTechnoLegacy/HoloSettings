@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Follows AOSP 4.4 preference_memoryusage.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:minHeight="?android:attr/listPreferredItemHeight"
+    android:gravity="center_vertical"
+    android:paddingStart="16dp" android:paddingEnd="16dp">
+    <com.techno.settings.PercentageBarChart
+        android:id="@+id/percentage_bar_chart"
+        android:layout_width="match_parent" android:layout_height="32dip"
+        android:gravity="center_vertical"
+        settings:minTickWidth="6dip"
+        settings:emptyColor="@color/memory_avail" />
+</LinearLayout>

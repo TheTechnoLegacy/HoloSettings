@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Structure follows AOSP 4.4 installed_app_details.xml -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingBottom="8dip">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingLeft="16dp" android:paddingRight="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical" android:orientation="horizontal"
+                android:paddingTop="8dip" android:paddingBottom="8dip">
+                <ImageView android:id="@+id/app_icon" android:layout_width="48dp" android:layout_height="48dp"
+                    android:layout_marginRight="12dip" android:scaleType="centerInside" android:contentDescription="@null" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:id="@+id/app_name" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:ellipsize="marquee" android:singleLine="true" android:textAppearance="?android:attr/textAppearanceLarge" />
+                    <TextView android:id="@+id/app_version" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textAppearance="?android:attr/textAppearanceSmall" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btn_force_stop" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Force stop" />
+                <Button android:id="@+id/btn_uninstall" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Uninstall" />
+            </LinearLayout>
+            <Button android:id="@+id/btn_notifications" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Show notifications" />
+        </LinearLayout>
+
+        <TextView style="?android:attr/listSeparatorTextViewStyle" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="8dip" android:text="Storage" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingLeft="16dp" android:paddingRight="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:baselineAligned="true">
+                <TextView android:text="Total" android:textAppearance="?android:attr/textAppearanceMedium"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:paddingTop="6dip" />
+                <View android:layout_width="0dip" android:layout_weight="1" android:layout_height="1dp"
+                    android:layout_gravity="bottom" android:layout_marginLeft="2dip" android:layout_marginRight="2dip"
+                    android:layout_marginBottom="4dip" android:background="@drawable/dotted_line" android:layerType="software" />
+                <TextView android:id="@+id/total_size_text" android:textAppearance="?android:attr/textAppearanceMedium"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:paddingTop="6dip" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:baselineAligned="true">
+                <TextView android:text="App" android:textAppearance="?android:attr/textAppearanceMedium"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:paddingTop="6dip" />
+                <View android:layout_width="0dip" android:layout_weight="1" android:layout_height="1dp"
+                    android:layout_gravity="bottom" android:layout_marginLeft="2dip" android:layout_marginRight="2dip"
+                    android:layout_marginBottom="4dip" android:background="@drawable/dotted_line" android:layerType="software" />
+                <TextView android:id="@+id/application_size_text" android:textAppearance="?android:attr/textAppearanceMedium"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:paddingTop="6dip" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:baselineAligned="true">
+                <TextView android:text="Data" android:textAppearance="?android:attr/textAppearanceMedium"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:paddingTop="6dip" />
+                <View android:layout_width="0dip" android:layout_weight="1" android:layout_height="1dp"
+                    android:layout_gravity="bottom" android:layout_marginLeft="2dip" android:layout_marginRight="2dip"
+                    android:layout_marginBottom="4dip" android:background="@drawable/dotted_line" android:layerType="software" />
+                <TextView android:id="@+id/data_size_text" android:textAppearance="?android:attr/textAppearanceMedium"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:paddingTop="6dip" />
+            </LinearLayout>
+            <Button android:id="@+id/btn_usage_access" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Allow usage access to see sizes" android:visibility="gone" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btn_clear_data" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Clear data" />
+                <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView style="?android:attr/listSeparatorTextViewStyle" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="8dip" android:text="Cache" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingLeft="16dp" android:paddingRight="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:baselineAligned="true">
+                <TextView android:text="Cache" android:textAppearance="?android:attr/textAppearanceMedium"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:paddingTop="6dip" />
+                <View android:layout_width="0dip" android:layout_weight="1" android:layout_height="1dp"
+                    android:layout_gravity="bottom" android:layout_marginLeft="2dip" android:layout_marginRight="2dip"
+                    android:layout_marginBottom="4dip" android:background="@drawable/dotted_line" android:layerType="software" />
+                <TextView android:id="@+id/cache_size_text" android:textAppearance="?android:attr/textAppearanceMedium"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:paddingTop="6dip" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+                <Button android:id="@+id/btn_clear_cache" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Clear cache" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView style="?android:attr/listSeparatorTextViewStyle" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="8dip" android:text="Launch by default" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingLeft="16dp" android:paddingRight="16dp">
+            <TextView android:id="@+id/auto_launch" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:paddingTop="6dip" android:textAppearance="?android:attr/textAppearanceSmall" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btn_clear_defaults" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Clear defaults" />
+                <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView style="?android:attr/listSeparatorTextViewStyle" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="8dip" android:text="Permissions" />
+        <TextView android:id="@+id/permissions_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:paddingLeft="16dp" android:paddingRight="16dp" android:paddingTop="6dip"
+            android:textAppearance="?android:attr/textAppearanceSmall" />
+    </LinearLayout>
+</ScrollView>

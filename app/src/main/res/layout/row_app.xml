@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Follows AOSP 4.4 manage_applications_item.xml: icon, name, size line, "Disabled" tag -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:gravity="center_vertical" android:minHeight="?android:attr/listPreferredItemHeight"
+    android:orientation="horizontal" android:paddingLeft="16dp" android:paddingRight="16dp"
+    android:paddingTop="8dp" android:paddingBottom="8dp">
+    <ImageView android:id="@+id/icon" android:layout_width="48dp" android:layout_height="48dp"
+        android:layout_marginRight="8dp" android:scaleType="centerInside" android:contentDescription="@null" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:ellipsize="marquee" android:singleLine="true" android:textAppearance="?android:attr/textAppearanceMedium" />
+        <TextView android:id="@+id/pkg" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:singleLine="true" android:textAppearance="?android:attr/textAppearanceSmall" />
+    </LinearLayout>
+    <TextView android:id="@+id/disabled" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginLeft="8dp" android:text="Disabled" android:textAppearance="?android:attr/textAppearanceSmall" />
+</LinearLayout>
